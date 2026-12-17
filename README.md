@@ -1,6 +1,6 @@
 # xactor
 
-xactor is a header-only, deterministic actor system for C++20, one of the
+xactor is a header-only, deterministic actor system for C++23, one of the
 libraries of [webcpp](https://github.com/webcpporg/webcpp).
 
 An actor is a logic that handles one message at a time, in a turn that lets

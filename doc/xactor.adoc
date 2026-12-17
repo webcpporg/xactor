@@ -12,7 +12,7 @@
 :example-caption!:
 :attribute-missing: warn
 
-xactor is a header-only, deterministic actor system for {cpp}20, one of the
+xactor is a header-only, deterministic actor system for {cpp}23, one of the
 libraries of https://github.com/webcpporg/webcpp[webcpp]. Its actors handle
 one message at a time, on one thread, in an order that depends only on the
 order the messages were sent; every execution is paid from a budget of fuel;

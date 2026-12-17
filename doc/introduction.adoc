@@ -35,7 +35,7 @@ layer on it.
 [#xactor-requirements]
 === Requirements
 
-* *A {cpp}20 compiler.* xactor's tests and examples are built and run
+* *A {cpp}23 compiler.* xactor's tests and examples are built and run
   natively, and for wasm32-wasip2 and wasm32-wasip3 with the Clang of
   wasi-sdk, under wasmtime (<<xactor-testing>>).
 * *Boost's headers, 1.92 or newer.* xactor uses Boost.System, for `result`

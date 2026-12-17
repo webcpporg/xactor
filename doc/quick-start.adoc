@@ -79,7 +79,7 @@ copied as `quick_start.cpp`, this command builds it:
 
 [source,bash]
 ----
-clang++ -std=c++20 -I libs/xactor/include -I libs/config/include quick_start.cpp \
+clang++ -std=c++23 -I libs/xactor/include -I libs/config/include quick_start.cpp \
     -o quick_start
 ----
 
@@ -93,7 +93,7 @@ condition.
 
 [source,bash]
 ----
-clang++ -std=c++20 -fno-exceptions -DBOOST_NO_EXCEPTIONS -I libs/xactor/include \
+clang++ -std=c++23 -fno-exceptions -DBOOST_NO_EXCEPTIONS -I libs/xactor/include \
     -I libs/config/include quick_start.cpp tools/throw_exception.cpp -o quick_start
 ----
 
