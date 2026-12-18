@@ -20,7 +20,7 @@ webcpp.example xactor_drivers.cpp ;
 webcpp.example xactor_testing.cpp ;
 # A static actor, whose behaviour is a Boost.MSM state machine.
 webcpp.example xactor_msm.cpp ;
-# Native only: Boost.Asio 1.92 does not compile for wasm32-wasip2 or
+# Native only: Boost.Asio 1.93 does not compile for wasm32-wasip2 or
 # wasm32-wasip3 with wasi-sdk 34 (no ESHUTDOWN, no ::pause, and a signal.h
 # that stops with #error), so drivers.hpp declares asio_driver only outside
 # WASI.

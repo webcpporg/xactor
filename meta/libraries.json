@@ -5,6 +5,6 @@
     "description": "A header-only, deterministic actor system: actors that handle one message at a time, with fuel per execution, timers and a lifecycle.",
     "category": ["Concurrent"],
     "maintainers": ["R <github.overboard312@passmail.net>"],
-    "cxxstd": "20",
+    "cxxstd": "23",
     "port-of": null
 }

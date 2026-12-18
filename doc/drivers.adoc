@@ -160,7 +160,7 @@ It prints:
 include::{examples}/xactor_asio.expected[]
 ----
 
-This is the one program of the page built natively only: Boost.Asio 1.92 does
+This is the one program of the page built natively only: Boost.Asio 1.93 does
 not compile for wasm32-wasip2 or wasm32-wasip3 with wasi-sdk 34, so
 `drivers.hpp` leaves `asio_driver` out of a WASI build, and Boost.Asio's
 headers with it.
